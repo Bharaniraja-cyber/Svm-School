@@ -1,16 +1,28 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-1",
+      "description": "Smiling students in a classroom",
+      "imageUrl": "https://images.unsplash.com/photo-1595315342828-f5c4749649ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50cyUyMGxpYnJhcnl8ZW58MHx8fHwxNzcwNzkxNDU2fDA&ixlib=rb-4.1.0&q=80&w=1920",
+      "imageHint": "students classroom"
+    },
+    {
+      "id": "about-us",
+      "description": "Modern school building exterior",
+      "imageUrl": "https://images.unsplash.com/photo-1619512673224-91cfb2688284?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx1bml2ZXJzaXR5JTIwY2FtcHVzfGVufDB8fHx8MTc3MDgzMTIwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school building"
+    },
+    {
       "id": "gallery-1",
-      "description": "Students studying in the library",
-      "imageUrl": "https://images.unsplash.com/photo-1595315342828-f5c4749649ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50cyUyMGxpYnJhcnl8ZW58MHx8fHwxNzcwNzkxNDU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "students library"
+      "description": "Students in a science lab",
+      "imageUrl": "https://images.unsplash.com/photo-1614934273038-8829c68de36c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2llbmNlJTIwbGFib3JhdG9yeXxlbnwwfHx8fDE3NzA3OTA1MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science lab"
     },
     {
       "id": "gallery-2",
-      "description": "University campus on a sunny day",
-      "imageUrl": "https://images.unsplash.com/photo-1619512673224-91cfb2688284?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx1bml2ZXJzaXR5JTIwY2FtcHVzfGVufDB8fHx8MTc3MDgzMTIwOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "university campus"
+      "description": "Students playing basketball",
+      "imageUrl": "https://images.unsplash.com/photo-1715419048458-c07619867936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkZW50JTIwc3BvcnRzfGVufDB8fHx8MTc3MDg5MjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student sports"
     },
     {
       "id": "gallery-3",
@@ -25,28 +37,22 @@
       "imageHint": "students collaborating"
     },
     {
-      "id": "gallery-5",
-      "description": "A lecture hall with students",
-      "imageUrl": "https://images.unsplash.com/photo-1596522354195-e84ae3c98731?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWN0dXJlJTIwaGFsbHxlbnwwfHx8fDE3NzA4NzAwODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "lecture hall"
+      "id": "news-1",
+      "description": "New science building groundbreaking ceremony",
+      "imageUrl": "https://images.unsplash.com/photo-1601074231509-dce351c05199?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzA4MjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building construction"
     },
     {
-      "id": "gallery-6",
-      "description": "Campus building exterior",
-      "imageUrl": "https://images.unsplash.com/photo-1675295740364-320b831fd16e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYW1wdXMlMjBidWlsZGluZ3xlbnwwfHx8fDE3NzA4OTIwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "campus building"
+      "id": "news-2",
+      "description": "University research team makes a discovery",
+      "imageUrl": "https://images.unsplash.com/photo-1614934273038-8829c68de36c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2llbmNlJTIwbGFib3JhdG9yeXxlbnwwfHx8fDE3NzA3OTA1MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science laboratory"
     },
     {
-      "id": "gallery-7",
-      "description": "Students playing sports on a field",
-      "imageUrl": "https://images.unsplash.com/photo-1715419048458-c07619867936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkZW50JTIwc3BvcnRzfGVufDB8fHx8MTc3MDg5MjA0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "student sports"
-    },
-    {
-      "id": "gallery-8",
-      "description": "Close-up of books in a library",
-      "imageUrl": "https://images.unsplash.com/photo-1485322551133-3a4c27a9d925?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaWJyYXJ5JTIwYm9va3N8ZW58MHx8fHwxNzcwODU5ODQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "library books"
+      "id": "news-3",
+      "description": "Annual student art exhibition opening night",
+      "imageUrl": "https://images.unsplash.com/photo-1605999081451-4436bf1d0d88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc3MDg4ODg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art exhibition"
     },
     {
       "id": "staff-1",
@@ -83,24 +89,6 @@
       "description": "Portrait of Dr. Ben Carter",
       "imageUrl": "https://images.unsplash.com/photo-1631556762764-100577512917?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwcmVzZWFyY2hlcnxlbnwwfHx8fDE3NzA4OTIwNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male researcher"
-    },
-    {
-      "id": "news-1",
-      "description": "New science building groundbreaking ceremony",
-      "imageUrl": "https://images.unsplash.com/photo-1601074231509-dce351c05199?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NzA4MjcxMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "building construction"
-    },
-    {
-      "id": "news-2",
-      "description": "University research team makes a discovery",
-      "imageUrl": "https://images.unsplash.com/photo-1614934273038-8829c68de36c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2llbmNlJTIwbGFib3JhdG9yeXxlbnwwfHx8fDE3NzA3OTA1MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "science laboratory"
-    },
-    {
-      "id": "news-3",
-      "description": "Annual student art exhibition opening night",
-      "imageUrl": "https://images.unsplash.com/photo-1605999081451-4436bf1d0d88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhcnQlMjBleGhpYml0aW9ufGVufDB8fHx8MTc3MDg4ODg5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "art exhibition"
     }
   ]
 }

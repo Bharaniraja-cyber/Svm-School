@@ -2,50 +2,40 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import {
-  Home,
-  Calendar,
-  Sparkles,
-  Users,
-  BookOpen,
-  Image,
-  MessageSquare,
-  GraduationCap,
-  Newspaper,
-} from "lucide-react";
-import { SidebarMenu, SidebarMenuItem, SidebarMenuButton } from "@/components/ui/sidebar";
+import { cn } from "@/lib/utils";
 
 const navItems = [
-  { href: "/", label: "Home", icon: Home },
-  { href: "/calendar", label: "Calendar", icon: Calendar },
-  { href: "/summarizer", label: "AI Summarizer", icon: Sparkles },
-  { href: "/directory", label: "Staff Directory", icon: Users },
-  { href: "/courses", label: "Courses", icon: BookOpen },
-  { href: "/gallery", label: "Gallery", icon: Image },
-  { href: "/forums", label: "Forums", icon: MessageSquare },
-  { href: "/grades", label: "Grades", icon: GraduationCap },
-  { href: "/news", label: "News", icon: Newspaper },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About Us" },
+  { href: "/courses", label: "Academics" },
+  { href: "/admissions", label: "Admissions" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/news", label: "News" },
+  { href: "/directory", label: "Directory" },
 ];
 
-export function MainNav() {
+export function MainNav({ isMobile = false, onLinkClick }: { isMobile?: boolean, onLinkClick?: () => void }) {
   const pathname = usePathname();
 
   return (
-    <SidebarMenu>
+    <nav className={cn(
+        "flex gap-4 lg:gap-6",
+        isMobile && "flex-col gap-2"
+    )}>
       {navItems.map((item) => (
-        <SidebarMenuItem key={item.href}>
-          <SidebarMenuButton
-            asChild
-            isActive={pathname === item.href}
-            tooltip={item.label}
-          >
-            <Link href={item.href}>
-              <item.icon />
-              <span>{item.label}</span>
-            </Link>
-          </SidebarMenuButton>
-        </SidebarMenuItem>
+        <Link
+          key={item.href}
+          href={item.href}
+          onClick={onLinkClick}
+          className={cn(
+            "text-sm font-medium transition-colors hover:text-primary",
+            pathname === item.href ? "text-primary" : "text-muted-foreground",
+            isMobile && "text-lg p-2 rounded-md hover:bg-accent/10"
+          )}
+        >
+          {item.label}
+        </Link>
       ))}
-    </SidebarMenu>
+    </nav>
   );
 }
